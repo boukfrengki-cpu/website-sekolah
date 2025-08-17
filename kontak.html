@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontak Sekolah</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .kontak-info {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .form-pesan {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .form-pesan input, .form-pesan textarea {
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    .form-pesan button {
+      background: #007BFF;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .form-pesan button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kontak Kami</h1>
+    <nav>
+      <a href="index.html">Beranda</a> |
+      <a href="profil.html">Profil</a> |
+      <a href="guru.html">Guru</a> |
+      <a href="berita.html">Berita</a> |
+      <a href="galeri.html">Galeri</a> |
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Informasi Kontak</h2>
+    <div class="kontak-info">
+      <p><strong>Alamat:</strong> Jl. Pendidikan No.123, Jakarta</p>
+      <p><strong>Telepon:</strong> (021) 1234567</p>
+      <p><strong>Email:</strong> info@sekolahkita.sch.id</p>
+    </div>
+
+    <h2>Kirim Pesan</h2>
+    <form class="form-pesan">
+      <input type="text" placeholder="Nama Anda" required>
+      <input type="email" placeholder="Email Anda" required>
+      <textarea rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sekolah Kita</p>
+  </footer>
+</body>
+</html>
